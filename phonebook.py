@@ -1,6 +1,4 @@
-numlist = [
-    0
-]         
+numlist = []         
 def add():
     name = input("Enter name: ")
     number = input("Enter number: ")
